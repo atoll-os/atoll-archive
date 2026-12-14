@@ -31,5 +31,7 @@ e365ef27945f05f6a40f64bcb70389b0f8b9b071ca194a042dbf989e0be2bee8 https://github.
 af5c7a58fdbe01760616b91f55233456eed802b41ee3af06db0942916a5e7c24 https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/network-manager-tui_1.58.1-1%2Bfajita1_arm64.deb
 68a3dde04b6bdd86258d2d730686a9d7e72c396228a221bf62bec41c2e3a58b0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll4/gnome-clocks_51.0-1%2Batoll4_amd64.deb
 67441d8b204fbc44bbe2e1119862a3f84bc40d34512eabda891bb8d68add3c29 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll4/gnome-clocks_51.0-1%2Batoll4_arm64.deb
+c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_amd64.deb
+271114a52b3d27e77c5509f33346214b58a68c6f647d3d3bf572dedb3e9e1e26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_arm64.deb
 72309e5b45bcb5f76de101b32496eafb584306afde0de6298d529803e6a3acbb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll8/atoll-mobile-shell_51.2.mobile.8-0%2Batoll8_amd64.deb
 35c872ffd581c831b81ad72fe845ba0fb479dcd2e4e3f4f42ceda640819dfa60 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll8/atoll-mobile-shell_51.2.mobile.8-0%2Batoll8_arm64.deb
