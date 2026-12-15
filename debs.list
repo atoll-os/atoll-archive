@@ -22,6 +22,13 @@ ebd53036b2b5b685d65f51f1dc7828d182f031dd8acb57079426fbfe78eaf94d https://github.
 651e21ef9d031e4c1a088e9ab3a8db5b9f07b3ab4364031fc7ad941add2a2c9c https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/libcamera-tools_0.8.0-4%2Batoll1_arm64.deb
 be37010604b55bde34113f2fa11bd352357a52b43fc5e34517711b9d32a66876 https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/libcamera-v4l2_0.8.0-4%2Batoll1_arm64.deb
 6daf333f34bff722c249653eb25599bc98a2cc05e07dc937646188325ed19198 https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/python3-libcamera_0.8.0-4%2Batoll1_arm64.deb
+e5039812b36e567a277ccd6f3376ec5a08820a12adc137d1b65982f8f1bac5f0 https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/gir1.2-modemmanager-1.0_1.24.2-2%2Batoll1_arm64.deb
+16ee139b319be820694cb5d33775a1f40b1d8f1886f8bef589bd67c05041afcc https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/libmm-glib0_1.24.2-2%2Batoll1_arm64.deb
+4f7c36a684d7ab505ccc2280c228aac7ce3b1d6253ad6694dba6da6dfe531fc1 https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/libmm-glib-dev_1.24.2-2%2Batoll1_arm64.deb
+cf985398606a7079c361c7acc981579c4cf75e7b5104e181e99227c187ce0348 https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/libmm-glib-doc_1.24.2-2%2Batoll1_all.deb
+b3d1be912f36d2fe0877f3b159acd62870bd06bfcde6b8c4f68c4ecb9094d2e1 https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/modemmanager_1.24.2-2%2Batoll1_arm64.deb
+706ed9afebac289ae406f6496de14ede4824b075f47c316faf2e09bc78074739 https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/modemmanager-dev_1.24.2-2%2Batoll1_arm64.deb
+6227ac80e1ff2033430c0a6714493fb230b6ae916886e1f5fe320f53872486b7 https://github.com/atoll-os/atoll/releases/download/pkg/modemmanager/1.24.2-2%2Batoll1/modemmanager-doc_1.24.2-2%2Batoll1_all.deb
 8e3dc4da60e932671198fddced2f34d7fd3a78f40ba7f20d8015724d7084fce9 https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/gir1.2-nm-1.0_1.58.1-1%2Bfajita1_arm64.deb
 4cbc695d4b89951337de093a9c4c423e224e11507b685d613b0b6aa1d4c4580a https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/libnm0_1.58.1-1%2Bfajita1_arm64.deb
 cd2ddc6c4808ee3cd7df46b9baaee7fe8ea00935f95a338941efa5ad338acceb https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/libnm-dev_1.58.1-1%2Bfajita1_arm64.deb
