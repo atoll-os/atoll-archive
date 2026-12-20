@@ -41,6 +41,11 @@ e365ef27945f05f6a40f64bcb70389b0f8b9b071ca194a042dbf989e0be2bee8 https://github.
 af5c7a58fdbe01760616b91f55233456eed802b41ee3af06db0942916a5e7c24 https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/network-manager-tui_1.58.1-1%2Bfajita1_arm64.deb
 68a3dde04b6bdd86258d2d730686a9d7e72c396228a221bf62bec41c2e3a58b0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll4/gnome-clocks_51.0-1%2Batoll4_amd64.deb
 67441d8b204fbc44bbe2e1119862a3f84bc40d34512eabda891bb8d68add3c29 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll4/gnome-clocks_51.0-1%2Batoll4_arm64.deb
+4e21d86c89c9ceb69bf3cc003cccd128b18597031419333937515bea3438945f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-common_51.1-1%2Bnext202612130119_all.deb
+4c97efc58d326693f5a2eaf5e2204f586ccdc92d5e675a2a3663e0a2a75a7aa0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-plugin-flatpak_51.1-1%2Bnext202612130119_amd64.deb
+4b9660c90c04c5868e30a463151250cb41136d28f8ee96e275fb0993975c7735 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-plugin-flatpak_51.1-1%2Bnext202612130119_arm64.deb
+b2c035326c8051ddea28fc6989c69e2e20440a172ef14cc8fa3410d2b46a0cec https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software_51.1-1%2Bnext202612130119_amd64.deb
+900f49def8862ded611c31c70516b32fea1c96224042030d7db92759106f40c6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software_51.1-1%2Bnext202612130119_arm64.deb
 51a5079ab6c1b8029230a500b156c2a84d1eea6e37aee731db38c4db0c4969b8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll1/gnome-calls_51.1-1%2Batoll1_amd64.deb
 97fa7b36cfc70c2469ee596787d5ee69f2e6290c86c2752950c89863359ce0cc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll1/gnome-calls_51.1-1%2Batoll1_arm64.deb
 c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_amd64.deb
