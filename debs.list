@@ -48,8 +48,8 @@ af5c7a58fdbe01760616b91f55233456eed802b41ee3af06db0942916a5e7c24 https://github.
 4b9660c90c04c5868e30a463151250cb41136d28f8ee96e275fb0993975c7735 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-plugin-flatpak_51.1-1%2Bnext202612130119_arm64.deb
 b2c035326c8051ddea28fc6989c69e2e20440a172ef14cc8fa3410d2b46a0cec https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software_51.1-1%2Bnext202612130119_amd64.deb
 900f49def8862ded611c31c70516b32fea1c96224042030d7db92759106f40c6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software_51.1-1%2Bnext202612130119_arm64.deb
-51a5079ab6c1b8029230a500b156c2a84d1eea6e37aee731db38c4db0c4969b8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll1/gnome-calls_51.1-1%2Batoll1_amd64.deb
-97fa7b36cfc70c2469ee596787d5ee69f2e6290c86c2752950c89863359ce0cc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll1/gnome-calls_51.1-1%2Batoll1_arm64.deb
+19ce4bce618530f07b3028c6f6f1f9c759c4b176fede26df7eaac69ab1bfd904 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll2/gnome-calls_51.1-1%2Batoll2_amd64.deb
+510d5e5733037524b6c9f1f7204034e7c86350af1cd88fe9b7904bef1dfe6bef https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll2/gnome-calls_51.1-1%2Batoll2_arm64.deb
 c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_amd64.deb
 271114a52b3d27e77c5509f33346214b58a68c6f647d3d3bf572dedb3e9e1e26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_arm64.deb
 8a079b26614e2dcbdfad754b38604960ef85bbbf31e69ea2c4434cbf86b283fa https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll3/gnome-control-center-data_51.1-2%2Batoll3_all.deb
