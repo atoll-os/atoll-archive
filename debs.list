@@ -77,3 +77,11 @@ e26025aeaa5b12d004d843c5972a83d8a7cf30ccc17343ca7942633a4146330c https://github.
 ff11b314d193d619115dbdb0c410a0518b64ce2f6774950f75e1e00acfa30d9d https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-vosk_0.3.45-0%2Batoll1_arm64.deb
 e820f6e6c9b502cb16fb170fe468ab4d4070c6bffd53254ff62fe0e95155c8f7 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calendar/51.0-1%2Batoll1/gnome-calendar_51.0-1%2Batoll1_amd64.deb
 b76ab150b3e09fb36d2320f02dc7f5744c49937fb43deb7f3370b63412cd0505 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calendar/51.0-1%2Batoll1/gnome-calendar_51.0-1%2Batoll1_arm64.deb
+6172ea3e6015a07727249c566aed3d7736c256418f2a8c8ca65e2db071c17fc4 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/gir1.2-priel-0_0.0.3-1_amd64.deb
+1cbc2bd8987fb6c398964a84047427c70eaa40a1094325b13091c8a1b1598d47 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/gir1.2-priel-0_0.0.3-1_arm64.deb
+7189ffc6bd3af11e34f01f4e1dfab528ad12eb2e7c2499c1140a48418ca43eeb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/libpriel-0-0_0.0.3-1_amd64.deb
+41a22402df975eb7d486968a81a0e32bd866bbc2a51f7413d0f275adc347925d https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/libpriel-0-0_0.0.3-1_arm64.deb
+b518aa2471abcd1063bca897ab6f5d3b91dcbec39a7c02464945c2656a994831 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/libpriel-0-0-dbgsym_0.0.3-1_amd64.deb
+35da3993f470b820f8a70374e52cbe4a9a30ee8d46c575acb70e01c776940d1e https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/libpriel-0-0-dbgsym_0.0.3-1_arm64.deb
+e04f19a9823e10e31dcd2f79a27c749c338a8a9404605e182d25833184d60acb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/libpriel-0-dev_0.0.3-1_amd64.deb
+132316b355892cc9b3844fb63b915bd1c84ea7c7c6275293d02f95dc685ebb16 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.3-1/libpriel-0-dev_0.0.3-1_arm64.deb
