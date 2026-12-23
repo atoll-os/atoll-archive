@@ -59,10 +59,10 @@ b505c85713a8342becdfa331e01ad30b2ad40ffb0482ff60be17444d028f1491 https://github.
 7ea26ec24f4b05531acea27a74f22afb7c9a2f6603afb1bba9c272a3f56fdddc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Batoll6/gnome-calls_51.1-1%2Batoll6_arm64.deb
 c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_amd64.deb
 271114a52b3d27e77c5509f33346214b58a68c6f647d3d3bf572dedb3e9e1e26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_arm64.deb
-3c99cd1ebaaf30d19592aeb911833e21353895736efe9b382e0ba66791374ea4 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll5/gnome-control-center-data_51.1-2%2Batoll5_all.deb
-3799a95a7ddadb7b16f2f0b51da4b44511ef7691f0ab839c30868c977eb056c8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll5/gnome-control-center-dev_51.1-2%2Batoll5_all.deb
-3dfa419e59ba1c0bf9fdb59e619dd2f0a0bedd361ab9d8dcb7c59f5f3cf8140c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll5/gnome-control-center_51.1-2%2Batoll5_amd64.deb
-9477235abf79fb2f0ae4cc4e271ebd5f05a4a533bc26678079ea6c1b96a52563 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll5/gnome-control-center_51.1-2%2Batoll5_arm64.deb
+48da064451db032d17d6519f57c0a780d3286dafa437279c6ef35b2775205446 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll6/gnome-control-center-data_51.1-2%2Batoll6_all.deb
+c1f25051639b4c6a109c3626bf5d688254002e37334d945bd912afea00776f86 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll6/gnome-control-center-dev_51.1-2%2Batoll6_all.deb
+1e088acd35ac1b183462d71819b15770f8b4c84f39c4641da84214fe6e6c1c26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll6/gnome-control-center_51.1-2%2Batoll6_amd64.deb
+c7c3175cb36579703426a7c86ec3802f61461efd119d53e3c12401756b11d63b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll6/gnome-control-center_51.1-2%2Batoll6_arm64.deb
 8b548f92a1ec733ea71db90c6d118e48b91c2118157d9fcbefcef9cad1cf342b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll16/atoll-mobile-shell_51.2.mobile.8-0%2Batoll16_amd64.deb
 41a5e2e0fcdf55ff52bb7aac9018e7180c55db695d0c8ef0c53b307c7828c1bc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll16/atoll-mobile-shell_51.2.mobile.8-0%2Batoll16_arm64.deb
 e6c162555d6f47c8d9d9e6d0d820cf154edffc5795321af17e9945743801b5d2 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-model-de_2026.08.24-0%2Batoll1_all.deb
