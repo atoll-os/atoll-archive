@@ -44,6 +44,10 @@ b90f82fcb346e248b1c382e27d6c460f9e1bf1d1582785088caaf6f11b13ae05 https://github.
 e365ef27945f05f6a40f64bcb70389b0f8b9b071ca194a042dbf989e0be2bee8 https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/network-manager-ovs_1.58.1-1%2Bfajita1_arm64.deb
 0f984929be83e4d4452e85b63b81dfa6967f17f95c84ce02593f855c4c5e1e9b https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/network-manager-team_1.58.1-1%2Bfajita1_arm64.deb
 af5c7a58fdbe01760616b91f55233456eed802b41ee3af06db0942916a5e7c24 https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/network-manager-tui_1.58.1-1%2Bfajita1_arm64.deb
+c4d41c130f2a45234f5bdacc99bcaf860982ce0b0c65434c768c7f9885ef535c https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/gjs-tests_1.90.1-1%2Batoll1_arm64.deb
+e293049a32dba2f47e343a069bd92401f4baa6b3085498e5da078d977933825f https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/gjs_1.90.1-1%2Batoll1_arm64.deb
+324917e3f9186e94379cb4f701976be78645ef5c288866bb6049f2f4c94f2fca https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/libgjs-dev_1.90.1-1%2Batoll1_arm64.deb
+d5a91a2bc7c26a93d2d6b3e1bb9c68c4a0295579c019f86bd6e61e2ab8d031bf https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/libgjs0_1.90.1-1%2Batoll1_arm64.deb
 1832b406eb0457e6165b093716e76dbd055ef7df4ae4643d12ba06c5c1773d64 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll5/gnome-clocks_51.0-1%2Batoll5_amd64.deb
 8b9abc33717f9dae115e663a9e267dd5ef6b23dac70a6aa5c6b02d1f85b742a8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll5/gnome-clocks_51.0-1%2Batoll5_arm64.deb
 4e21d86c89c9ceb69bf3cc003cccd128b18597031419333937515bea3438945f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-common_51.1-1%2Bnext202612130119_all.deb
