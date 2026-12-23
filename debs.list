@@ -109,3 +109,5 @@ b66dbe0c99fdfe3cbc1dc6ea7157a6beff849c02e9ad0669e67d45ac6f81423d https://github.
 ed49b872cbce8e28be0fa653c663f5199acfc270ad0f9f0a0fd6d7e7b8b997ff https://github.com/atoll-os/atoll/releases/download/pkg/vte2.91/0.84.3-2%2Batoll1/libvte-2.91-gtk4-0_0.84.3-2%2Batoll1_arm64.deb
 77764c0de11ba28be477147429db5b28b00de0dc2fdf85e6a4142cb8f7a81ed5 https://github.com/atoll-os/atoll/releases/download/pkg/vte2.91/0.84.3-2%2Batoll1/libvte-2.91-gtk4-dev_0.84.3-2%2Batoll1_arm64.deb
 1dbfc731ec23d1be8c804eb01b15047beae2b439dd71a3cc0fb55026bf9d2086 https://github.com/atoll-os/atoll/releases/download/pkg/vte2.91/0.84.3-2%2Batoll1/libvte-2.91-gtk4-doc_0.84.3-2%2Batoll1_all.deb
+4e2d6e7e9eec113b4bd60658c7afb25f18105ebc1c0f7e1a715e7675bae5b58b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll1/gnome-console_51.0-2%2Batoll1_amd64.deb
+700fa5a94986be80a648dad0e9744899daf09da1f888d86705040e2822451786 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll1/gnome-console_51.0-2%2Batoll1_arm64.deb
