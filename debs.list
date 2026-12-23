@@ -48,8 +48,8 @@ c4d41c130f2a45234f5bdacc99bcaf860982ce0b0c65434c768c7f9885ef535c https://github.
 e293049a32dba2f47e343a069bd92401f4baa6b3085498e5da078d977933825f https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/gjs_1.90.1-1%2Batoll1_arm64.deb
 324917e3f9186e94379cb4f701976be78645ef5c288866bb6049f2f4c94f2fca https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/libgjs-dev_1.90.1-1%2Batoll1_arm64.deb
 d5a91a2bc7c26a93d2d6b3e1bb9c68c4a0295579c019f86bd6e61e2ab8d031bf https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll1/libgjs0_1.90.1-1%2Batoll1_arm64.deb
-7859d6795809ec4389c9ad04cbdc8ee469d9a6faeb1de311160ab97ec12f4c1c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll6/gnome-clocks_51.0-1%2Batoll6_amd64.deb
-9f16ad0e982c364c5e5467fb5e55a5091d48d70b609fde89e784e18f8baafaa0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll6/gnome-clocks_51.0-1%2Batoll6_arm64.deb
+c19238fda77664a4015c213935109a562f3355bace4e45db7cda997707e0252a https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll7/gnome-clocks_51.0-1%2Batoll7_amd64.deb
+f1dc6936e0cbaa4d13f9c2c112db67794495bf592f0bb5efd347e2ba0ff22f3e https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll7/gnome-clocks_51.0-1%2Batoll7_arm64.deb
 4e21d86c89c9ceb69bf3cc003cccd128b18597031419333937515bea3438945f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-common_51.1-1%2Bnext202612130119_all.deb
 4c97efc58d326693f5a2eaf5e2204f586ccdc92d5e675a2a3663e0a2a75a7aa0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-plugin-flatpak_51.1-1%2Bnext202612130119_amd64.deb
 4b9660c90c04c5868e30a463151250cb41136d28f8ee96e275fb0993975c7735 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612130119/gnome-software-plugin-flatpak_51.1-1%2Bnext202612130119_arm64.deb
