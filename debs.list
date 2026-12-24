@@ -75,8 +75,8 @@ ae7c357a894a5fa690e0d3e4482a7435aaf5381153ab9d849821d8a504971579 https://github.
 47a7ee6a48f1da4834ef5c5368575ec30761e5525b6b94b6b6ea7d33f5476754 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-moonshine_0.1.6-0%2Batoll1_arm64.deb
 e26025aeaa5b12d004d843c5972a83d8a7cf30ccc17343ca7942633a4146330c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-vosk_0.3.45-0%2Batoll1_amd64.deb
 ff11b314d193d619115dbdb0c410a0518b64ce2f6774950f75e1e00acfa30d9d https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-vosk_0.3.45-0%2Batoll1_arm64.deb
-e820f6e6c9b502cb16fb170fe468ab4d4070c6bffd53254ff62fe0e95155c8f7 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calendar/51.0-1%2Batoll1/gnome-calendar_51.0-1%2Batoll1_amd64.deb
-b76ab150b3e09fb36d2320f02dc7f5744c49937fb43deb7f3370b63412cd0505 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calendar/51.0-1%2Batoll1/gnome-calendar_51.0-1%2Batoll1_arm64.deb
+bd588d18d1e2f7d5bf0f28cf987a5d9a93910fe96fa44a31e208b841c5faee74 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calendar/51.0-1%2Batoll2/gnome-calendar_51.0-1%2Batoll2_amd64.deb
+e52a4f81ef09cf3297d9551b4eaf22916a5117ceb05cfce038700c89be4dc34b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calendar/51.0-1%2Batoll2/gnome-calendar_51.0-1%2Batoll2_arm64.deb
 df822426f2f0816179aaed087073dfab95f3629a608d5fa28bc722c33bdfbe7f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.6-1/gir1.2-priel-0_0.0.6-1_amd64.deb
 6038a4e421da2a89089c8c5dc729b8ed8c41fbdee7d50369c388f7ff9c3c4510 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.6-1/gir1.2-priel-0_0.0.6-1_arm64.deb
 568a1dbfac369a13a8d92ac6a0d356df9f4105cca830c2eb7658aa8e1c3f38f4 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.6-1/libpriel-0-0_0.0.6-1_amd64.deb
