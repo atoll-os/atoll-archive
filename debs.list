@@ -88,9 +88,9 @@ f7edd407b361b39bc1af908b456e3a146c7c22498e43be7997a9a7acaa4898f5 https://github.
 846ae61ee64605863488d58c9c73e3d02e7e15f1edc35c3eaaaae96205a8a159 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-weather/50.0-3%2Batoll2/gnome-weather_50.0-3%2Batoll2_all.deb
 8b5d127db3b60408b1f1f885cd122a9f40b71fd4ca83cc5a747fcf20e18d5040 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Batoll1/gnome-contacts_51.0-1%2Batoll1_amd64.deb
 37d8affe3a20ec06590a7765f23f7dd367e23e3ed904db5bb485edb717df870c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Batoll1/gnome-contacts_51.0-1%2Batoll1_arm64.deb
-fd886ae19de52b2bab65bb637a127bc6b3a3e816a2005bd96ff08b0e588df3ec https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll3/epiphany-browser_51.3-1%2Batoll3_amd64.deb
-7bcada9ac8a2542fcd67b3a9c194d87a62bf9d09c7b35bace97bda4396f6eace https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll3/epiphany-browser_51.3-1%2Batoll3_arm64.deb
-4585d99f29ac9a7751c1004a817739b9d2d92f4aa90346bed680d4714b2e4dc7 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll3/epiphany-browser-data_51.3-1%2Batoll3_all.deb
+a3b2d45860b6061de7f7919b2a7bb11594fa947165bc7bfdb02be412ad1e8e66 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll4/epiphany-browser_51.3-1%2Batoll4_amd64.deb
+5e7c216630f46f2610bfa136775ae747e1937c95fa6130ecc1c1dad1052e1884 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll4/epiphany-browser_51.3-1%2Batoll4_arm64.deb
+ad40137e7259024319d39534c4d8400598272b7846c657118dc5e6ca95567967 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll4/epiphany-browser-data_51.3-1%2Batoll4_all.deb
 2c5cdb93d1fd4f76c6a58fdbfd94dd8fccfce51623f159c6925d064041338e09 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-files/51.0.1-3%2Batoll3/gir1.2-nautilus-4.1_51.0.1-3%2Batoll3_amd64.deb
 c5f1d03a2420e882a1e6b7cbb387befdf2a66e925c21b3142120a40c2cd698bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-files/51.0.1-3%2Batoll3/gir1.2-nautilus-4.1_51.0.1-3%2Batoll3_arm64.deb
 12b505cd87abe5eff52747949583625f35a912d4c8d45e80f94d25e2f073bb11 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-files/51.0.1-3%2Batoll3/libnautilus-extension-dev_51.0.1-3%2Batoll3_amd64.deb
