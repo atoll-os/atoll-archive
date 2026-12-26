@@ -85,7 +85,7 @@ c05b7822134e7b0ae6359a131f6ccb35923150625aa6dc162ddeb8b256d094b0 https://github.
 4046cbeb885d81f841aaa9d449b82a01884ede572f1efaed9602640cd0a2ce16 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-0-dbgsym_0.0.9-1_arm64.deb
 f6a5141194987b28eaf4df24d8c24cc90a32ecc876c06d55830eb712b13353ec https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-dev_0.0.9-1_amd64.deb
 e4906f4eb977685dbf2e5aff2917a793ab566838e5e0ef5e45699d495d93ccb3 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-dev_0.0.9-1_arm64.deb
-846ae61ee64605863488d58c9c73e3d02e7e15f1edc35c3eaaaae96205a8a159 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-weather/50.0-3%2Batoll2/gnome-weather_50.0-3%2Batoll2_all.deb
+0e75a628f91082a6107697500af23edd52866de993dafba69dace9e5482ec9cf https://github.com/atoll-os/atoll/releases/download/pkg/atoll-weather/50.0-3%2Batoll4/gnome-weather_50.0-3%2Batoll4_all.deb
 1d2b506c7639852b8e9fda97def4a3e9ee40072ef01539b4fe52ff0455d18eee https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll5/gnome-contacts_51.0-1%2Bb1%2Batoll5_amd64.deb
 0dd707a173f2f31a753ee2843202040d9dc42c65231e4b055169e2775cb87278 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll5/gnome-contacts_51.0-1%2Bb1%2Batoll5_arm64.deb
 28320527ea7d2d683ec6cbed2e33dceeb060686ef573a7dc0e55e968bcdd381e https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll7/epiphany-browser_51.3-1%2Batoll7_amd64.deb
