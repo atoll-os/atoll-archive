@@ -144,8 +144,8 @@ fa3a1858f1180d654c6470cf1ecaf038e2acc2ca9263f255bfc80bf5ca9be8b2 https://github.
 90f498e96a3fe87a882533a01a7d3efc66018a542022d86022f6c3268e406222 https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/papers-common_51.1-2%2Batoll2_all.deb
 ffdeb890cf9d36cc723bef6f8deb2cc14b1220152b7741f44bbfab891335ee7e https://github.com/atoll-os/atoll/releases/download/pkg/gnome-text-editor/51.0-1%2Batoll1/gnome-text-editor_51.0-1%2Batoll1_amd64.deb
 0535c400112301aa8345c7bb44fb52b8d14d39ef3d64402400c6d20c9b2a7821 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-text-editor/51.0-1%2Batoll1/gnome-text-editor_51.0-1%2Batoll1_arm64.deb
-f72cec974351579daa20873ed16dae741a8d941e4f4cd0ec6a1f41a3b550e03b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-snapshot/51.0-2%2Batoll3/gnome-snapshot_51.0-2%2Batoll3_amd64.deb
-c992fb6d78cd81546b31a731827fa8e99c6f2bc099a7b94b41ef695a6be12be7 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-snapshot/51.0-2%2Batoll3/gnome-snapshot_51.0-2%2Batoll3_arm64.deb
+9a2bc2295575dceb3de6f9abc597bace1e600a48ecd27a99388722bd20e08070 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-snapshot/51.0-2%2Batoll4/gnome-snapshot_51.0-2%2Batoll4_amd64.deb
+88ac28e70e28d16a7161f8d909fbfee856b61f43a1f8a333fd076fadb62930da https://github.com/atoll-os/atoll/releases/download/pkg/atoll-snapshot/51.0-2%2Batoll4/gnome-snapshot_51.0-2%2Batoll4_arm64.deb
 2da9f9936c04863bb6c4aea4377664f42173fef2312d0ded8722ad673ae03494 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-calculator/51.1-1%2Batoll1/gnome-calculator_51.1-1%2Batoll1_amd64.deb
 cb6f6faf273644f40b3e5da2dc972b014a6700ca3fe05c7aa48f3d078ff7c5a2 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-calculator/51.1-1%2Batoll1/gnome-calculator_51.1-1%2Batoll1_arm64.deb
 27eda09b1140c6e2243322de687f723c030bc9cb1d9a13af3295ba9bdf55da93 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-sound-recorder/43_beta-6%2Batoll1/gnome-sound-recorder_43.beta-6%2Batoll1_all.deb
