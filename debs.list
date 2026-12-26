@@ -1,22 +1,22 @@
 # The packages in Atoll's apt archive: one line per .deb, its SHA-256 and the release asset it comes from.
 # Only tagged releases of the source repos; a new version is a new line here (and the old one removed), in a PR.
 # build-deb.sh refuses a file whose hash differs.
-bb47861b7ee901f2925a42e436e0372c971c6b7cbe44081030b3d4290a8e283a https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-apps_0.1.40_all.deb
-83137b68eb9c00087ded19ee79df4f5cea8cd777a52ad679cdf0cbf89387e5dc https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-archive-keyring_0.1.40_all.deb
-a0b021be8c360f3b9e0a74ad53b472034292e5dcf27078d32fede4b0e04fe590 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-branding_0.1.40_all.deb
-98f9f63e741f8adcdedcba3e63887defce10f1bcaf50286cf4e664033074b702 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-flatpak-defaults_0.1.40_all.deb
-1c927b509452839af6ae849710831516672c2d3820722184a505f9ef385cebdd https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-location_0.1.40_arm64.deb
-a0e36d32531ba6a7b2a6392d1b1ecf38210a35321346bab18a0e18ac52737985 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-os-release_0.1.40_all.deb
-fb6be27fa2e46be1f11e6ffdacb89330b7c8fcccfbcc7a6e6864b923f10e39e1 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-password-dbgsym_0.1.40_arm64.deb
-2a5189b6f5255c1a87e724a6b065ea1774b773a528a15cf0a506bde69f092f5d https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-password_0.1.40_arm64.deb
-b8fae9c11bccdf76ae35bc5c416be6f0e5567cfaf831e78111231c9528d6cec3 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-phone_0.1.40_arm64.deb
-4d5aff455d34355f6f91a56057d7321ec3978381a5a6ecf4ca6ca6c012a99040 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-session_0.1.40_all.deb
-4bd5f49bdf78548471af7f0d762e8c937ab5e172f9f72761cc35f988fd36da57 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-speech-dbgsym_0.1.40_arm64.deb
-ba840017c6983b27cf4afe24d411e685cdf1cb3ce7a2262469a527977676c454 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-speech_0.1.40_arm64.deb
-6d1bf0f0e7034efeedcf1ec3f4e8e98363c62b02f15db5695c79d23785c80207 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-updates_0.1.40_all.deb
-238c97518bdfcecaaee6a223f2e5f6f2e2936d18768e70e136e945afe8ab439f https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-wakeup-dbgsym_0.1.40_arm64.deb
-29701a1dd47de79941d3aa589460d2664dadcbb93960fe487a05cba7b30c6bcc https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/atoll-wakeup_0.1.40_arm64.deb
-92cc52b865664fb9fba63bb2a570fde5b19dae890f048937f28f943e2eb39830 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.40/gnome-shell-extension-atoll_0.1.40_all.deb
+a68cf842ae442c2480400001c8c6b892277994b69e54ac66e6b69cd0b885f1d5 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-apps_0.1.41_all.deb
+0cc6a963c4d32ffcc96644dce1cb00f4b529e2d5c02a8a26e4dd1c18c8672217 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-archive-keyring_0.1.41_all.deb
+92d4f748e8df531656d89247ccf33518b2d361612560baa2bf5a09ccd8834357 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-branding_0.1.41_all.deb
+65ae0a759cb04824c72c35cb5348eaf7c5d75e314f4529f2a7e21ab3a16a63f2 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-flatpak-defaults_0.1.41_all.deb
+d161b6dd2811c7f488f6a4dbed4f52009b0208dd017774cdb71bbddf4bbd2bb6 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-location_0.1.41_arm64.deb
+ab522cc37a06cbd99f0c627d3963021128fdc8ae8a6a04d83363ed2622960f7f https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-os-release_0.1.41_all.deb
+4fb472e25959fef415db8402fe54d75673c6a4518249a9442c76c99231716d4f https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-password-dbgsym_0.1.41_arm64.deb
+ad94d24ed14559b36f3130d3ea1841cfd8f1fb2899e5ce6d40a78f4896cbdf48 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-password_0.1.41_arm64.deb
+d7438e9f3ff75b7e22ebf43a1e5e551ddca24e6bc1c8deb475431ad18dc0b6b8 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-phone_0.1.41_arm64.deb
+57a8dcdb8bf6f3d1e643517a21ddf0fda156f4c84fc65717888892cdba667ded https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-session_0.1.41_all.deb
+88c631b975dc1b8913be14ff789376d4bbc34c5a4fff8db24be3da02766b3a51 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-speech-dbgsym_0.1.41_arm64.deb
+d074ee0f4fbe2037108741c45f46e997b15eb1e8ee6b616accffcba76550ebed https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-speech_0.1.41_arm64.deb
+0173d2ab19877507b4e4fed2d4974f46e0c1780f5fad2e3e19ad3ccfdaddd0c4 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-updates_0.1.41_all.deb
+7ecd4dde69f346d07cfd1fe358dbf5cd39d740336640f3f2637ce3e133540528 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-wakeup-dbgsym_0.1.41_arm64.deb
+eeadd3b1cc7d0351aa909cdb1a9620dd28d59d5f8d90eae97d69be1a995b9152 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-wakeup_0.1.41_arm64.deb
+296f0057266f55585b0b88bd6c6764b31463626d1ea616a8bf0177916f9e834e https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/gnome-shell-extension-atoll_0.1.41_all.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
 c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
 ebd53036b2b5b685d65f51f1dc7828d182f031dd8acb57079426fbfe78eaf94d https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/gstreamer1.0-libcamera_0.8.0-4%2Batoll1_arm64.deb
