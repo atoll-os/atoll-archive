@@ -55,8 +55,8 @@ fbb402b6a8c585206e597c26a87bbd33258cc60a76b2e9ce307bb8017ef4fed6 https://github.
 9db6942e04e2259b54a79c5c2cc936d490b836f12141cd6fb49b6997b8006090 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612261025/gnome-software-plugin-flatpak_51.1-1%2Bnext202612261025_arm64.deb
 750fdc2cbbf59a6abd6978155814a57771c085bbe20889a054503096d3ce9171 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612261025/gnome-software_51.1-1%2Bnext202612261025_amd64.deb
 d838f13ed5ca60d165790f7ab6315ae411a18b320e34f0d7c03ce31cd0d9f8eb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612261025/gnome-software_51.1-1%2Bnext202612261025_arm64.deb
-6379811a746218c65cc67afec7659d76289e909c5249cd5748ee928c44a47039 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll8/gnome-calls_51.1-1%2Bb1%2Batoll8_amd64.deb
-cf9ebbea1bce9eb51494556a706aa59bdbdfc3e466e5b80fb9b187d21b5b8160 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll8/gnome-calls_51.1-1%2Bb1%2Batoll8_arm64.deb
+9e4b580f0c062497f6fb27cea04b3ad989c08e89ac6198acc85f88683935196e https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll9/gnome-calls_51.1-1%2Bb1%2Batoll9_amd64.deb
+18ce45f4a523412802e7e9a19758a28470255573f2234eea774aa77f887dbb77 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll9/gnome-calls_51.1-1%2Bb1%2Batoll9_arm64.deb
 c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_amd64.deb
 271114a52b3d27e77c5509f33346214b58a68c6f647d3d3bf572dedb3e9e1e26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_arm64.deb
 b42ab2defec0ca74c6b97fb201ee23562332bffe6958417909e2de195ff96a8f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll9/gnome-control-center-data_51.1-2%2Batoll9_all.deb
@@ -86,8 +86,8 @@ c05b7822134e7b0ae6359a131f6ccb35923150625aa6dc162ddeb8b256d094b0 https://github.
 f6a5141194987b28eaf4df24d8c24cc90a32ecc876c06d55830eb712b13353ec https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-dev_0.0.9-1_amd64.deb
 e4906f4eb977685dbf2e5aff2917a793ab566838e5e0ef5e45699d495d93ccb3 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-dev_0.0.9-1_arm64.deb
 846ae61ee64605863488d58c9c73e3d02e7e15f1edc35c3eaaaae96205a8a159 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-weather/50.0-3%2Batoll2/gnome-weather_50.0-3%2Batoll2_all.deb
-05ec9c6d014ffb2e2def548e24a3a119189bea12b6cffb0ebd1bd418e29d571e https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll3/gnome-contacts_51.0-1%2Bb1%2Batoll3_amd64.deb
-f65828edaabff15494d6e22b2097af4e9cd6fc47c81612b084fd2b29ec39a9bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll3/gnome-contacts_51.0-1%2Bb1%2Batoll3_arm64.deb
+0c3d251716f14445bff072e87430325f6340235c6c01789bf71e8d4ea484ce1d https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll4/gnome-contacts_51.0-1%2Bb1%2Batoll4_amd64.deb
+8d22ba587bb979d301c8518fc582e282b474bafc35c5149f15332b9e3e4e3682 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll4/gnome-contacts_51.0-1%2Bb1%2Batoll4_arm64.deb
 76717e8b3e5cebe72da5b19ef1dab5c209f489fe0da650d2951d81ef8f83584f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll6/epiphany-browser_51.3-1%2Batoll6_amd64.deb
 5768665613600d627be0da1029bbc4fb6ff9b49b8e2b40076c5b38ed6e6ac740 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll6/epiphany-browser_51.3-1%2Batoll6_arm64.deb
 36fe469cc609aa5a2b29571c1c7b2f24ff3afffce21947a232cdd1b470a86abe https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll6/epiphany-browser-data_51.3-1%2Batoll6_all.deb
