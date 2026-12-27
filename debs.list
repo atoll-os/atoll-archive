@@ -112,8 +112,8 @@ ed49b872cbce8e28be0fa653c663f5199acfc270ad0f9f0a0fd6d7e7b8b997ff https://github.
 683559651e69990edb2e4dc8b9e3f80b48a1871e8c2f7cf8b2d959e7547af691 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll4/gnome-console_51.0-2%2Batoll4_amd64.deb
 cc16279ea62fafa15624ab887887607c3d6ce58a916b05b202d0881e74901a36 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll4/gnome-console_51.0-2%2Batoll4_arm64.deb
 58e6793ab1c9b4940b653038aeb83061b2bcccd2593d47f57984954a7f853554 https://github.com/atoll-os/atoll/releases/download/pkg/xdg-desktop-portal-gnome/51.0-2%2Batoll2/xdg-desktop-portal-gnome_51.0-2%2Batoll2_arm64.deb
-417075a919cdc1d369ac303e7643c0d4aaa8bdbabfe28087e55880a5cf47b8c6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-maps/51.2-1%2Batoll4/gnome-maps_51.2-1%2Batoll4_amd64.deb
-0f53e8bd602ede0d4720692f74117ca0a9080468705013cd189f975161c00eda https://github.com/atoll-os/atoll/releases/download/pkg/atoll-maps/51.2-1%2Batoll4/gnome-maps_51.2-1%2Batoll4_arm64.deb
+dd587122511a0bb03fb73dc20fbb24643c77ee2d242585e45a16faaa0020e933 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-maps/51.2-1%2Batoll5/gnome-maps_51.2-1%2Batoll5_amd64.deb
+4125d5b2214c6b9c528d67f1ed8064f03d3069dd4694e7f4a924a0b1651af2dc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-maps/51.2-1%2Batoll5/gnome-maps_51.2-1%2Batoll5_arm64.deb
 95c0635009fbca9e242f0042ef044e303f168fd292d4aadc5c65214198d79260 https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/gir1.2-gtk-4.0_4.24.1%2Bds-1%2Batoll4_amd64.deb
 849cd5c545f95b45709c7786fae4a939b3ac26629213874c76cd89d77b7b0e9a https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/gir1.2-gtk-4.0_4.24.1%2Bds-1%2Batoll4_arm64.deb
 52704b69180d695a2d719521ceac59a20300d312213e27e70a97c80b8357f498 https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/gtk-4-examples_4.24.1%2Bds-1%2Batoll4_amd64.deb
