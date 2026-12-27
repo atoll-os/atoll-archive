@@ -128,8 +128,8 @@ be6ca1cd14b6181642a604a0595b0973a11804ff4af3939f3ea98d0f99df1f67 https://github.
 ab2270a943e1de1f76fd2fb3487978f022afed9cf08b47a167437c33615f584b https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/libgtk-4-dev_4.24.1%2Bds-1%2Batoll4_amd64.deb
 95cf53855270f97522b98f10eac3dd3a2b498d92d3d92ae93fca8411bcff7ffa https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/libgtk-4-dev_4.24.1%2Bds-1%2Batoll4_arm64.deb
 cc136484b21d529ce443125f96721bb30d967ec4e28a8d8f12a3da865fdd16c9 https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/libgtk-4-doc_4.24.1%2Bds-1%2Batoll4_all.deb
-2f0bf05af52c7578468448278112200c9607981d92f39b7e19bb9d06d7524842 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll2/loupe_51.2-1%2Batoll2_amd64.deb
-0fd710b27197d472f667a6fa50a2537354608ccd44f5146996b10b35a8b223e7 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll2/loupe_51.2-1%2Batoll2_arm64.deb
+967c62009b388525781bd8b9c2d9f4f242a1ee00bb88ba49777a92c64f7dec02 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll3/loupe_51.2-1%2Batoll3_amd64.deb
+77c64d64f832f3be022870d0a44cee800e82f4727827f1b9915a3fa8150fa974 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll3/loupe_51.2-1%2Batoll3_arm64.deb
 b50daa20b4837639313d763366bcf00130a85b23448de3848a9e3083a3028efb https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/gir1.2-papers-4.0_51.1-2%2Batoll2_amd64.deb
 27efdc775ff18c745126270e73f2247ae65be411fde034c16d3ff4c319473ada https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/gir1.2-papers-4.0_51.1-2%2Batoll2_arm64.deb
 e65f9b83235566119d620c20d24cc742dc9ec174c6ce09724cd77872dfd770a5 https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/libpapers-dev_51.1-2%2Batoll2_amd64.deb
@@ -142,10 +142,11 @@ a4fcce6a69fc21444098c1dc3129d8228013d7bae15f3a43812c012d5d8f0ef9 https://github.
 8c37c301634f8fb29070cdabb0482129ae8cf4adb111bc9eb2903f952b60f200 https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/papers_51.1-2%2Batoll2_amd64.deb
 fa3a1858f1180d654c6470cf1ecaf038e2acc2ca9263f255bfc80bf5ca9be8b2 https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/papers_51.1-2%2Batoll2_arm64.deb
 90f498e96a3fe87a882533a01a7d3efc66018a542022d86022f6c3268e406222 https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll2/papers-common_51.1-2%2Batoll2_all.deb
-ffdeb890cf9d36cc723bef6f8deb2cc14b1220152b7741f44bbfab891335ee7e https://github.com/atoll-os/atoll/releases/download/pkg/gnome-text-editor/51.0-1%2Batoll1/gnome-text-editor_51.0-1%2Batoll1_amd64.deb
-0535c400112301aa8345c7bb44fb52b8d14d39ef3d64402400c6d20c9b2a7821 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-text-editor/51.0-1%2Batoll1/gnome-text-editor_51.0-1%2Batoll1_arm64.deb
+37b2c43c52ad61adb2e2165ae27da0f5123eab832e58a78ae2d099b6fff057c1 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-text-editor/51.0-1%2Batoll2/gnome-text-editor_51.0-1%2Batoll2_amd64.deb
+58b2ab94c2b34f609c0f332fa50a854a3b260f98ea439ae20b7fd008c375b4c9 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-text-editor/51.0-1%2Batoll2/gnome-text-editor_51.0-1%2Batoll2_arm64.deb
 db8684c6785f76defe8b0419f0e0084e4b9801d8a9f3052d0c5364c40c826252 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-snapshot/51.0-2%2Batoll5/gnome-snapshot_51.0-2%2Batoll5_amd64.deb
 a784018c8771703192142051a9b9b737cae8f46e9087d5b879dd9375b9a8a2fc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-snapshot/51.0-2%2Batoll5/gnome-snapshot_51.0-2%2Batoll5_arm64.deb
-2da9f9936c04863bb6c4aea4377664f42173fef2312d0ded8722ad673ae03494 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-calculator/51.1-1%2Batoll1/gnome-calculator_51.1-1%2Batoll1_amd64.deb
-cb6f6faf273644f40b3e5da2dc972b014a6700ca3fe05c7aa48f3d078ff7c5a2 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-calculator/51.1-1%2Batoll1/gnome-calculator_51.1-1%2Batoll1_arm64.deb
+87d1b7184f59b42b002bcba31f8b99660c58346d317bd0e354823903f706f695 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-calculator/51.1-1%2Batoll2/gnome-calculator_51.1-1%2Batoll2_amd64.deb
+3db600e2df3191a2a6da774147a747320782ca0e7e65ca3c8666cc7bf8326364 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-calculator/51.1-1%2Batoll2/gnome-calculator_51.1-1%2Batoll2_arm64.deb
 27eda09b1140c6e2243322de687f723c030bc9cb1d9a13af3295ba9bdf55da93 https://github.com/atoll-os/atoll/releases/download/pkg/gnome-sound-recorder/43_beta-6%2Batoll1/gnome-sound-recorder_43.beta-6%2Batoll1_all.deb
+97306a46f1e192ca109bd99dac80cb3b8869060519ffac5f8cfa5371a26dc3c1 https://github.com/atoll-os/atoll/releases/download/pkg/showtime/50.1.1-1%2Batoll1/showtime_50.1.1-1%2Batoll1_all.deb
