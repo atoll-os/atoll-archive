@@ -128,8 +128,8 @@ be6ca1cd14b6181642a604a0595b0973a11804ff4af3939f3ea98d0f99df1f67 https://github.
 ab2270a943e1de1f76fd2fb3487978f022afed9cf08b47a167437c33615f584b https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/libgtk-4-dev_4.24.1%2Bds-1%2Batoll4_amd64.deb
 95cf53855270f97522b98f10eac3dd3a2b498d92d3d92ae93fca8411bcff7ffa https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/libgtk-4-dev_4.24.1%2Bds-1%2Batoll4_arm64.deb
 cc136484b21d529ce443125f96721bb30d967ec4e28a8d8f12a3da865fdd16c9 https://github.com/atoll-os/atoll/releases/download/pkg/gtk4/4.24.1%2Bds-1%2Batoll4/libgtk-4-doc_4.24.1%2Bds-1%2Batoll4_all.deb
-967c62009b388525781bd8b9c2d9f4f242a1ee00bb88ba49777a92c64f7dec02 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll3/loupe_51.2-1%2Batoll3_amd64.deb
-77c64d64f832f3be022870d0a44cee800e82f4727827f1b9915a3fa8150fa974 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll3/loupe_51.2-1%2Batoll3_arm64.deb
+6067788df0bed714a1dd4b8e244a175612428b8c090c5f734a3bd0084cc692fc https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll4/loupe_51.2-1%2Batoll4_amd64.deb
+0cdae4f06da01651dca441d99fa290c4033ba473f33ef9f7374ad9d4c34263b4 https://github.com/atoll-os/atoll/releases/download/pkg/loupe/51.2-1%2Batoll4/loupe_51.2-1%2Batoll4_arm64.deb
 d7db2aab2252c8f79715110e6b2e0eb22a9cdb226d736ddfff7e45db0827fccb https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll3/gir1.2-papers-4.0_51.1-2%2Batoll3_amd64.deb
 8a783a451ba699c0770d8853d454d6755c9241a3bdd3188cad93ab92b8c62b70 https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll3/gir1.2-papers-4.0_51.1-2%2Batoll3_arm64.deb
 e1ac95c9c26ddd5c06f5807f418bf6442cc10f8a0fab4cb98360796e385f9d2d https://github.com/atoll-os/atoll/releases/download/pkg/papers/51.1-2%2Batoll3/libpapers-dev_51.1-2%2Batoll3_amd64.deb
