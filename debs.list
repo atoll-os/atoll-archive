@@ -63,8 +63,8 @@ c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.
 f3480a68b5ce962c74dbb4658c4cbba37ddfb4ab772c3481b4428e10fa925ae2 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll12/gnome-control-center-dev_51.1-2%2Batoll12_all.deb
 33d1eb3d7e8c6884a5df443c8d303c454f0fdb69b6265d6ed4b34e1669e9a785 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll12/gnome-control-center_51.1-2%2Batoll12_amd64.deb
 059bad5bb19445950215de9cd8d35b63522acd3a4bcd261e6ff5cb39be6fa4bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll12/gnome-control-center_51.1-2%2Batoll12_arm64.deb
-c6a0442bae6beffed62c3da761600977fb1af2d933aca09e1dd6a3782e0e606c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll22/atoll-mobile-shell_51.2.mobile.8-0%2Batoll22_amd64.deb
-142349ef71fadacac6c08872261775ed050654bf4fbcbd13a785ae13fa719c56 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll22/atoll-mobile-shell_51.2.mobile.8-0%2Batoll22_arm64.deb
+1477a66774d730aab5caf8c58acd0eddad52c4f01d442b1ec369a829acd64102 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll23/atoll-mobile-shell_51.2.mobile.8-0%2Batoll23_amd64.deb
+5cf90e064d0dc33eed71e49b95f065b674394516a07e5981ae4afa858ba108c3 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll23/atoll-mobile-shell_51.2.mobile.8-0%2Batoll23_arm64.deb
 e6c162555d6f47c8d9d9e6d0d820cf154edffc5795321af17e9945743801b5d2 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-model-de_2026.08.24-0%2Batoll1_all.deb
 7d7131f6c5a18fdae48d95d10e863f94c868695698489aac76c25004a29b5ba0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-model-en_2026.11.02-0%2Batoll1_all.deb
 1332f29b8483e43c9c8bcc69262b8bfb2a792c2522ddc90b18de7f5940d807d6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-speech-models/1/atoll-speech-model-es_2026.08.24-0%2Batoll1_all.deb
