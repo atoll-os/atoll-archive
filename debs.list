@@ -55,8 +55,8 @@ edd674278e2dbbe3d06f36e26449bb602b0fd6870642a63f6f8e2490ca5882cc https://github.
 5284be60d258eb462961a77767184a86d774584486f22dcb56b707180f46733b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612262219/gnome-software-plugin-flatpak_51.1-1%2Bnext202612262219_arm64.deb
 27c6f896463975af1e7c68140a0bb9cea3e4e0d4c831d5d266343192c0d39376 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612262219/gnome-software_51.1-1%2Bnext202612262219_amd64.deb
 ba5972110cfe45697b535b6402949f68ddcca60c1aa245d4953f74b4e8e31890 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612262219/gnome-software_51.1-1%2Bnext202612262219_arm64.deb
-dfd86f5a6bdbb3919f3d42ef0c19dd73a6c0ccae07dd8d96bba617dd437eebeb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll11/gnome-calls_51.1-1%2Bb1%2Batoll11_amd64.deb
-6107036ea61073c880ecd451d30bb719c5815b3e57e39f63207ca5eac4f03c40 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll11/gnome-calls_51.1-1%2Bb1%2Batoll11_arm64.deb
+4bca22fe7fd0b6cf56af2544ba27e64ea838bb97805a5b5b852e2786cb612f26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll12/gnome-calls_51.1-1%2Bb1%2Batoll12_amd64.deb
+851eb84af69517c9cbcdbd4a759e54daf32603b4c14eec317293a5e92091365c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-calls/51.1-1%2Bb1%2Batoll12/gnome-calls_51.1-1%2Bb1%2Batoll12_arm64.deb
 c1d58ab576c0e4c4af9dc92fdb917483f934152ed049c71f0dfc1e99ee603e01 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_amd64.deb
 271114a52b3d27e77c5509f33346214b58a68c6f647d3d3bf572dedb3e9e1e26 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-initial-setup/51.1-2%2Batoll4/gnome-initial-setup_51.1-2%2Batoll4_arm64.deb
 6e58aecf53894d83389c58fc85fd4a806e752df164ea7b9a887ec290a81e55f0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-settings/51.1-2%2Batoll11/gnome-control-center-data_51.1-2%2Batoll11_all.deb
@@ -109,8 +109,8 @@ b66dbe0c99fdfe3cbc1dc6ea7157a6beff849c02e9ad0669e67d45ac6f81423d https://github.
 ed49b872cbce8e28be0fa653c663f5199acfc270ad0f9f0a0fd6d7e7b8b997ff https://github.com/atoll-os/atoll/releases/download/pkg/vte2.91/0.84.3-2%2Batoll1/libvte-2.91-gtk4-0_0.84.3-2%2Batoll1_arm64.deb
 77764c0de11ba28be477147429db5b28b00de0dc2fdf85e6a4142cb8f7a81ed5 https://github.com/atoll-os/atoll/releases/download/pkg/vte2.91/0.84.3-2%2Batoll1/libvte-2.91-gtk4-dev_0.84.3-2%2Batoll1_arm64.deb
 1dbfc731ec23d1be8c804eb01b15047beae2b439dd71a3cc0fb55026bf9d2086 https://github.com/atoll-os/atoll/releases/download/pkg/vte2.91/0.84.3-2%2Batoll1/libvte-2.91-gtk4-doc_0.84.3-2%2Batoll1_all.deb
-6c4290d61cdff64136ed62c9de5c95a0eb4836147fef872cd2ecd83a2e83bb20 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll3/gnome-console_51.0-2%2Batoll3_amd64.deb
-8dae60bf329472452eb8508d4f79f954b720219d2d10f7136e751f8b111e9e03 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll3/gnome-console_51.0-2%2Batoll3_arm64.deb
+683559651e69990edb2e4dc8b9e3f80b48a1871e8c2f7cf8b2d959e7547af691 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll4/gnome-console_51.0-2%2Batoll4_amd64.deb
+cc16279ea62fafa15624ab887887607c3d6ce58a916b05b202d0881e74901a36 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-console/51.0-2%2Batoll4/gnome-console_51.0-2%2Batoll4_arm64.deb
 58e6793ab1c9b4940b653038aeb83061b2bcccd2593d47f57984954a7f853554 https://github.com/atoll-os/atoll/releases/download/pkg/xdg-desktop-portal-gnome/51.0-2%2Batoll2/xdg-desktop-portal-gnome_51.0-2%2Batoll2_arm64.deb
 417075a919cdc1d369ac303e7643c0d4aaa8bdbabfe28087e55880a5cf47b8c6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-maps/51.2-1%2Batoll4/gnome-maps_51.2-1%2Batoll4_amd64.deb
 0f53e8bd602ede0d4720692f74117ca0a9080468705013cd189f975161c00eda https://github.com/atoll-os/atoll/releases/download/pkg/atoll-maps/51.2-1%2Batoll4/gnome-maps_51.2-1%2Batoll4_arm64.deb
