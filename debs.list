@@ -18,7 +18,8 @@ d074ee0f4fbe2037108741c45f46e997b15eb1e8ee6b616accffcba76550ebed https://github.
 eeadd3b1cc7d0351aa909cdb1a9620dd28d59d5f8d90eae97d69be1a995b9152 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/atoll-wakeup_0.1.41_arm64.deb
 296f0057266f55585b0b88bd6c6764b31463626d1ea616a8bf0177916f9e834e https://github.com/atoll-os/atoll/releases/download/atoll/0.1.41/gnome-shell-extension-atoll_0.1.41_all.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
-c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
+f7b4777a400db00a3d98a1d595e11432942f279e004ff44a71feeba18b5d91c7 https://github.com/JumpLink/curlew/releases/download/v0.4.0/curlew_0.4.0-1_amd64.deb
+05610dc11f1ba3fae6307cd0520a67bdfc04508dd29f1dfe0e7f274162755f7f https://github.com/JumpLink/curlew/releases/download/v0.4.0/curlew_0.4.0-1_arm64.deb
 ebd53036b2b5b685d65f51f1dc7828d182f031dd8acb57079426fbfe78eaf94d https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/gstreamer1.0-libcamera_0.8.0-4%2Batoll1_arm64.deb
 122233ed5982cc0948c821017eca2dd75c5a3578affbe79285ae4439db8d67ac https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/libcamera0.8_0.8.0-4%2Batoll1_arm64.deb
 1b1c33d66c0128089cbe0f4acde21b112c867332fcc8624656c4d01ff912406a https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.8.0-4%2Batoll1/libcamera-dev_0.8.0-4%2Batoll1_arm64.deb
