@@ -48,8 +48,8 @@ ebfc69d522dd0248b767529d2e442cc37ca9aac3a6fe66502070d542f69536c3 https://github.
 95c92bdb6915c66e108f8fb681632a79f2dd2d4fbedd390a33dbb335c0010c8e https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll2/gjs_1.90.1-1%2Batoll2_arm64.deb
 01c0c39761fc3f87264989910ea77ba880af8e167a9679d2e48da909fa1cc520 https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll2/libgjs-dev_1.90.1-1%2Batoll2_arm64.deb
 cb95c4e9344270c4d91dca1f3d508503812541a2291867c3d61753e69b37e6f2 https://github.com/atoll-os/atoll/releases/download/pkg/gjs/1.90.1-1%2Batoll2/libgjs0_1.90.1-1%2Batoll2_arm64.deb
-7dc6fcfe06a4792faa83c71ccef31458f423aebf8425c837e60280a3f6069716 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll10/gnome-clocks_51.0-1%2Batoll10_amd64.deb
-edba9d699a1f6cd1a6b21e0848cd1f2c473d0f46ea47dea1a5f5d625aae19fdc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll10/gnome-clocks_51.0-1%2Batoll10_arm64.deb
+2cbbaa9aad935f4f6176537894588e7d27db02c9a20f0d285f1ed5aebe371e53 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll11/gnome-clocks_51.0-1%2Batoll11_amd64.deb
+cbf37ee3a8f16db51d21b03e781b5b855373fa949a009a57d760b274fad6ae59 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll11/gnome-clocks_51.0-1%2Batoll11_arm64.deb
 57e52b61be3b693939fc8c6b281b29e32ca6211982c58d42d6f5ca78b9222460 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612262219/gnome-software-common_51.1-1%2Bnext202612262219_all.deb
 edd674278e2dbbe3d06f36e26449bb602b0fd6870642a63f6f8e2490ca5882cc https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612262219/gnome-software-plugin-flatpak_51.1-1%2Bnext202612262219_amd64.deb
 5284be60d258eb462961a77767184a86d774584486f22dcb56b707180f46733b https://github.com/atoll-os/atoll/releases/download/pkg/atoll-software-next/51.1-1%2Bnext202612262219/gnome-software-plugin-flatpak_51.1-1%2Bnext202612262219_arm64.deb
@@ -86,8 +86,8 @@ c05b7822134e7b0ae6359a131f6ccb35923150625aa6dc162ddeb8b256d094b0 https://github.
 f6a5141194987b28eaf4df24d8c24cc90a32ecc876c06d55830eb712b13353ec https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-dev_0.0.9-1_amd64.deb
 e4906f4eb977685dbf2e5aff2917a793ab566838e5e0ef5e45699d495d93ccb3 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-priel/0.0.9-1/libpriel-0-dev_0.0.9-1_arm64.deb
 e75a54ac5e5d81b4716fb586dd85c620bfb852ff6cc993b5970171323ec8b649 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-weather/50.0-3%2Batoll5/gnome-weather_50.0-3%2Batoll5_all.deb
-7d99c0605f3528b237fe1fb31b6aba3577162c540393dd792e08f44b206cc2df https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll6/gnome-contacts_51.0-1%2Bb1%2Batoll6_amd64.deb
-2e1bde8b50a1d185f1c13d7c34e02d806ef915fcf476bc1ffc93158b012ebf64 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll6/gnome-contacts_51.0-1%2Bb1%2Batoll6_arm64.deb
+ce7e48d5edbedc7370d3d61c38b1e698b4d3c8af60a92735051ed84e02423014 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll7/gnome-contacts_51.0-1%2Bb1%2Batoll7_amd64.deb
+eac754b16894b3d322a1ae59583375a3d4f9d72362ff94fbcbcd8d025b260eba https://github.com/atoll-os/atoll/releases/download/pkg/atoll-contacts/51.0-1%2Bb1%2Batoll7/gnome-contacts_51.0-1%2Bb1%2Batoll7_arm64.deb
 28320527ea7d2d683ec6cbed2e33dceeb060686ef573a7dc0e55e968bcdd381e https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll7/epiphany-browser_51.3-1%2Batoll7_amd64.deb
 7f6ce6ec0ee4e2189e196722883337efda4eb78e863e09aa00cfc62758da41a6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll7/epiphany-browser_51.3-1%2Batoll7_arm64.deb
 35b91148662acd074a9c62f24da96ef31c48f505de1c1df8299ef1d68573d6c6 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-web/51.3-1%2Batoll7/epiphany-browser-data_51.3-1%2Batoll7_all.deb
